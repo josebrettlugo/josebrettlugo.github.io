@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>José Brett Lugo · Portafolio de Ciberseguridad</title>
+<meta name="description" content="Portafolio de José Brett Lugo: ciberseguridad, seguridad web, bases de datos y OT/ICS.">
+<style>
+:root{--bg:#0b1220;--card:#121b2e;--line:#22304d;--txt:#e6ecf5;--mut:#9aa8bf;--acc:#3ddc97;--acc2:#4ea8ff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+a{color:var(--acc2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+header{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+.tag{font-family:ui-monospace,Consolas,monospace;color:var(--acc);font-size:14px}
+h1{font-size:clamp(32px,5vw,48px);margin:8px 0 6px;line-height:1.15}
+.sub{color:var(--mut);font-size:18px;max-width:680px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{border:1px solid var(--line);padding:10px 18px;border-radius:8px;color:var(--txt);font-weight:600}
+.btn.pri{background:var(--acc);color:#05231a;border-color:var(--acc)}
+.btn:hover{text-decoration:none;border-color:var(--acc)}
+section{padding:48px 0;border-bottom:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 20px}h2 span{color:var(--acc);font-family:ui-monospace,Consolas,monospace;font-size:16px;margin-right:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0 0 12px;color:var(--mut);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:ui-monospace,Consolas,monospace;font-size:12px;background:#0d2a22;color:var(--acc);padding:3px 8px;border-radius:999px}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills .chip{font-size:14px;padding:6px 12px;background:#0f2238;color:var(--acc2)}
+ul.list{margin:0;padding-left:20px;color:var(--mut)}ul.list li{margin:6px 0}ul.list b{color:var(--txt)}
+footer{padding:36px 0;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="tag">$ whoami</div>
+    <h1>José Brett Lugo</h1>
+    <p class="sub">Ingeniero Industrial y estudiante de Ingeniería en Ciberseguridad en el IPSS. Trabajo en seguridad web,
+      bases de datos y ciberseguridad industrial OT/ICS, con 16 años de experiencia en gestión comercial y seguridad industrial.</p>
+    <div class="btns">
+      <a class="btn pri" href="https://github.com/josebrettlugo">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/jose-brett-lugo">LinkedIn</a>
+      <a class="btn" href="mailto:jgbrett27@gmail.com">Contacto</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2><span>01</span>Proyectos</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Laboratorio Sinu River</h3>
+        <p>Tienda web segura con 20 pruebas automáticas: defensa CSRF en tres capas, encabezados HTTP, Argon2id,
+          cifrado AES-256-GCM por columna, roles RBAC y seguridad por fila en PostgreSQL sobre TLS 1.3.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">PostgreSQL</span><span class="chip">Bash</span></div>
+        <p style="margin:12px 0 0"><a href="https://github.com/josebrettlugo/lab-sinuriver">Ver código →</a></p>
+      </div>
+      <div class="card">
+        <h3>Retos de Programming · TRAMA CTF</h3>
+        <p>Diseñé y programé los 3 retos de Programming de la competencia: un cliente interactivo que se adapta a un cambio
+          de regla, la ingeniería inversa de un protocolo binario y la predicción del generador MT19937.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Ingeniería inversa</span><span class="chip">PRNG</span></div>
+        <p style="margin:12px 0 0"><a href="https://github.com/josebrettlugo/trama-ctf-programming">Ver retos →</a></p>
+      </div>
+      <div class="card">
+        <h3>Sistema de facturación</h3>
+        <p>Aplicación por capas con registro transaccional, integridad referencial, validación de RUT chileno y
+          exportación de facturas a Excel por rango de fechas.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">SQLite</span><span class="chip">openpyxl</span></div>
+        <p style="margin:12px 0 0"><a href="https://github.com/josebrettlugo/sistema-facturacion-python">Ver código →</a></p>
+      </div>
+      <div class="card">
+        <h3>Sistema de cuentas corrientes</h3>
+        <p>Abonos y cargos con validación de saldo, historial de movimientos, exportación a Excel y un reporte binario
+          que excluye las claves. Trabajo en equipo.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">SQLite</span><span class="chip">pickle</span></div>
+        <p style="margin:12px 0 0"><a href="https://github.com/josebrettlugo/sistema-cuentas-corrientes-python">Ver código →</a></p>
+      </div>
+      <div class="card">
+        <h3>TRAMA CTF 2026 · "Vector Fantasma"</h3>
+        <p>Cofundador de Nodo Trama. Organización de la competencia en CTFd, con charlas de speakers durante tres días y premiación online.</p>
+        <div class="chips"><span class="chip">CTFd</span><span class="chip">Criptografía</span><span class="chip">OSINT</span><span class="chip">Forense</span></div>
+        <p style="margin:12px 0 0"><a href="https://nodotrama.cl">nodotrama.cl →</a></p>
+      </div>
+      <div class="card">
+        <h3>CTF HACK7 ENDGAME</h3>
+        <p>Identidad visual y piezas de difusión del evento, con videos adaptados a Instagram, TikTok, LinkedIn y Facebook.</p>
+        <div class="chips"><span class="chip">Diseño</span><span class="chip">Video</span><span class="chip">Comunidad</span></div>
+      </div>
+      <div class="card">
+        <h3>Huawei ICT Competition 2026–2027</h3>
+        <p>Competidor del Computing Track en la región Latinoamérica, representando al IPSS.</p>
+        <div class="chips"><span class="chip">openEuler</span><span class="chip">openGauss</span><span class="chip">Kunpeng</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span>02</span>Habilidades</h2>
+    <div class="skills">
+      <span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">HTML / CSS</span>
+      <span class="chip">SQL · PostgreSQL</span><span class="chip">NoSQL</span><span class="chip">APIs REST · JSON</span>
+      <span class="chip">Gestión de secretos (.env)</span><span class="chip">Linux · Bash</span><span class="chip">Redes · VLAN · VLSM</span>
+      <span class="chip">Cisco Packet Tracer</span><span class="chip">Seguridad web (OWASP)</span><span class="chip">Criptografía aplicada</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span>03</span>Formación y logros</h2>
+    <ul class="list">
+      <li><b>Ingeniería en Ciberseguridad</b> · Instituto Profesional San Sebastián (2026 – en curso)</li>
+      <li><b>Ingeniero Industrial</b> · Universidad José María Vargas, Venezuela (2009)</li>
+      <li><b>TSU en Producción Industrial</b> · IUT "Juan Pablo Pérez Alfonzo", Venezuela (2004)</li>
+      <li><b>1er lugar</b> · CTF Metaverso Talca</li>
+      <li><b>Asistente</b> · 1er y II Congreso IA LATAM 2026</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 José Brett Lugo · Santiago, Chile · <a href="mailto:jgbrett27@gmail.com">jgbrett27@gmail.com</a></div>
+</footer>
+</body>
+</html>
